@@ -1,0 +1,597 @@
+
+/* ============================================
+   ZYVREN ROBLOX HUB - COMPLETE TRANSLATIONS
+   English, Arabic, French
+   ============================================ */
+
+const translations = {
+    en: {
+        // Navigation
+        home: "Home",
+        tools: "Tools",
+        ideas: "Ideas",
+        resources: "Resources",
+        favorites: "Favorites",
+        privacy: "Privacy Policy",
+        terms: "Terms of Service",
+        cookies: "Cookie Policy",
+        
+        // Hero Section
+        hero_badge: "🚀 Free Forever • No Ads • Open Source",
+        hero_title: "Ultimate Roblox Creator Hub",
+        hero_desc: "Professional calculators, creative generators, and expert resources to power your Roblox development journey. All free, no sign-up required.",
+        hero_cta_tools: "⚡ Explore Tools",
+        hero_cta_ideas: "💡 Get Ideas",
+        hero_cta_resources: "📚 Learn More",
+        
+        // Stats
+        tools_count: "Professional Tools",
+        ideas_count: "Game Ideas",
+        users_count: "Happy Creators",
+        rating: "User Rating",
+        
+        // Sections
+        popular_tools: "Popular Tools",
+        recent_tools: "Recently Added",
+        all_tools: "All Tools",
+        featured_categories: "Featured Categories",
+        faq_title: "Frequently Asked Questions",
+        cta_title: "Ready to Create?",
+        cta_desc: "Start using our free tools and bring your Roblox ideas to life.",
+        
+        // Search
+        search_placeholder: "Search tools, ideas, resources...",
+        search_no_results: "No results found for",
+        search_try_again: "Try different keywords or browse categories.",
+        
+        // Filter
+        filter_all: "All",
+        filter_calculators: "Calculators",
+        filter_generators: "Generators",
+        filter_idea_tools: "Idea Tools",
+        filter_simulator: "Simulator",
+        filter_tycoon: "Tycoon",
+        filter_horror: "Horror",
+        filter_adventure: "Adventure",
+        filter_rpg: "RPG",
+        filter_fighting: "Fighting",
+        filter_survival: "Survival",
+        filter_anime: "Anime",
+        filter_fantasy: "Fantasy",
+        filter_military: "Military",
+        
+        // Tool Names
+        tool_robux_calc: "Robux Calculator",
+        tool_gamepass_calc: "Game Pass Profit Calculator",
+        tool_clothing_calc: "Clothing Profit Calculator",
+        tool_ugc_calc: "UGC Profit Calculator",
+        tool_devex_calc: "DevEx Calculator",
+        tool_tax_calc: "Roblox Tax Calculator",
+        tool_server_calc: "Private Server Cost Calculator",
+        tool_username_gen: "Username Generator",
+        tool_group_gen: "Group Name Generator",
+        tool_display_gen: "Display Name Generator",
+        tool_game_name_gen: "Game Name Generator",
+        tool_clan_gen: "Clan Name Generator",
+        tool_bio_gen: "Bio Generator",
+        tool_desc_gen: "Game Description Generator",
+        tool_currency_gen: "Currency Generator",
+        tool_badge_gen: "Badge Name Generator",
+        tool_idea_gen: "Game Idea Generator",
+        tool_update_gen: "Update Idea Generator",
+        tool_event_gen: "Event Generator",
+        tool_challenge_gen: "Challenge Generator",
+        
+        // Tool Descriptions
+        tool_desc_robux_calc: "Convert Robux to USD with real-time rates",
+        tool_desc_devex_calc: "Calculate your Developer Exchange earnings",
+        tool_desc_username_gen: "Generate unique and creative Roblox usernames",
+        tool_desc_idea_gen: "Get inspired with random game concepts",
+        tool_desc_tax_calc: "Calculate Roblox marketplace tax deductions",
+        tool_desc_server_calc: "Estimate private server hosting costs",
+        tool_desc_gamepass_calc: "Calculate potential game pass revenue",
+        tool_desc_clothing_calc: "Estimate clothing item sales profit",
+        tool_desc_ugc_calc: "Calculate UGC item earnings",
+        tool_desc_group_gen: "Create memorable group names",
+        tool_desc_display_gen: "Generate stylish display names",
+        tool_desc_game_name_gen: "Create catchy game titles",
+        tool_desc_clan_gen: "Generate epic clan names",
+        tool_desc_bio_gen: "Create cool profile bios",
+        tool_desc_desc_gen: "Generate engaging game descriptions",
+        tool_desc_currency_gen: "Create unique in-game currency names",
+        tool_desc_badge_gen: "Generate creative badge names",
+        tool_desc_update_gen: "Get ideas for game updates",
+        tool_desc_event_gen: "Generate in-game event concepts",
+        tool_desc_challenge_gen: "Create random game challenges",
+        
+        // Tool UI
+        label_enter_robux: "Enter Robux Amount:",
+        label_estimated_usd: "Estimated USD Value",
+        label_after_tax: "After 30% Tax:",
+        label_select_style: "Select Style:",
+        label_select_category: "Select Category:",
+        label_generated: "Generated Result",
+        label_generate_new: "Generate New",
+        label_copy: "Copy",
+        label_save: "Save to Favorites",
+        label_remove: "Remove",
+        label_share: "Share",
+        label_copy_result: "Copy Result",
+        label_open_tool: "Open Tool",
+        label_coming_soon: "Coming Soon",
+        label_under_development: "This tool is under active development.",
+        
+        // Categories
+        cat_cool: "Cool",
+        cat_rare: "Rare",
+        cat_gaming: "Gaming",
+        cat_funny: "Funny",
+        cat_pro: "Pro",
+        cat_short: "Short",
+        cat_aesthetic: "Aesthetic",
+        
+        // Ideas
+        ideas_page_title: "100+ Roblox Game Ideas",
+        ideas_search: "Search game ideas...",
+        idea_difficulty_easy: "Easy",
+        idea_difficulty_medium: "Medium",
+        idea_difficulty_hard: "Hard",
+        
+        // Resources
+        resources_title: "Roblox Development Resources",
+        resource_getting_started: "Getting Started with Roblox Studio",
+        resource_getting_started_desc: "Complete beginner's guide to Roblox Studio interface, tools, and basic operations. Learn how to create your first game.",
+        resource_shortcuts: "Essential Studio Shortcuts",
+        resource_shortcuts_desc: "Master these keyboard shortcuts to boost your development speed and workflow efficiency.",
+        resource_lua_basics: "Lua Scripting Basics",
+        resource_lua_basics_desc: "Start learning Lua, the programming language powering Roblox games. From variables to functions.",
+        resource_building_tips: "Building Tips & Techniques",
+        resource_building_tips_desc: "Professional building techniques for creating stunning environments and structures.",
+        resource_game_design: "Game Design Principles",
+        resource_game_design_desc: "Learn core game design concepts to create engaging and fun experiences.",
+        resource_monetization: "Monetization Guide",
+        resource_monetization_desc: "Learn how to monetize your game with game passes, developer products, and more.",
+        resource_performance: "Performance Optimization",
+        resource_performance_desc: "Tips to keep your game running smoothly with high FPS and low memory usage.",
+        resource_publishing: "Publishing Guide",
+        resource_publishing_desc: "Step-by-step guide to publish your game on Roblox platform.",
+        resource_common_mistakes: "Beginner Mistakes to Avoid",
+        resource_common_mistakes_desc: "Common pitfalls new developers face and how to avoid them.",
+        
+        // Favorites
+        favorites_empty: "No favorites yet. Start adding tools and ideas you like!",
+        favorites_clear: "Clear All Favorites",
+        favorites_confirm_clear: "Are you sure you want to remove all favorites?",
+        
+        // History
+        history_title: "Recent Activity",
+        history_empty: "No history yet. Start using tools to see your activity.",
+        history_clear: "Clear History",
+        
+        // Notifications
+        toast_copied: "📋 Copied to clipboard!",
+        toast_saved: "⭐ Added to favorites!",
+        toast_removed: "🗑️ Removed from favorites",
+        toast_cleared: "🧹 All favorites cleared",
+        toast_language_changed: "🌐 Language changed successfully",
+        toast_theme_changed: "🎨 Theme updated",
+        toast_error: "❌ Something went wrong. Please try again.",
+        toast_offline: "📡 You are offline. Using cached data.",
+        toast_online: "🌐 Back online!",
+        
+        // Footer
+        footer_desc: "Premium free tools for Roblox creators worldwide. No ads, no tracking, completely free forever.",
+        quick_links: "Quick Links",
+        legal: "Legal",
+        connect: "Connect With Us",
+        all_rights: "All rights reserved.",
+        footer_disclaimer: "Not affiliated with Roblox Corporation. Roblox is a registered trademark.",
+        
+        // Misc
+        loading: "Loading...",
+        loading_tools: "Loading tools...",
+        loading_ideas: "Loading ideas...",
+        loading_resources: "Loading resources...",
+        back_to_top: "Back to top",
+        close: "Close",
+        yes: "Yes",
+        no: "No",
+        confirm: "Confirm",
+        cancel: "Cancel",
+    },
+    
+    ar: {
+        // Navigation
+        home: "الرئيسية",
+        tools: "الأدوات",
+        ideas: "الأفكار",
+        resources: "الموارد",
+        favorites: "المفضلة",
+        privacy: "سياسة الخصوصية",
+        terms: "شروط الخدمة",
+        cookies: "سياسة ملفات الارتباط",
+        
+        // Hero Section
+        hero_badge: "🚀 مجاني للأبد • بدون إعلانات • مفتوح المصدر",
+        hero_title: "منصة روبلوكس الإبداعية الشاملة",
+        hero_desc: "حاسبات احترافية، مولدات إبداعية، وموارد متخصصة لدعم رحلتك في تطوير روبلوكس. كلها مجانية، بدون تسجيل.",
+        hero_cta_tools: "⚡ استكشف الأدوات",
+        hero_cta_ideas: "💡 احصل على أفكار",
+        hero_cta_resources: "📚 تعلم المزيد",
+        
+        // Stats
+        tools_count: "أداة احترافية",
+        ideas_count: "فكرة لعبة",
+        users_count: "مستخدم سعيد",
+        rating: "تقييم المستخدمين",
+        
+        // Sections
+        popular_tools: "الأدوات الشائعة",
+        recent_tools: "أضيفت مؤخراً",
+        all_tools: "جميع الأدوات",
+        featured_categories: "فئات مميزة",
+        faq_title: "الأسئلة الشائعة",
+        cta_title: "مستعد للإبداع؟",
+        cta_desc: "ابدأ باستخدام أدواتنا المجانية وحول أفكارك في روبلوكس إلى واقع.",
+        
+        // Search
+        search_placeholder: "ابحث في الأدوات، الأفكار، الموارد...",
+        search_no_results: "لا توجد نتائج لـ",
+        search_try_again: "جرب كلمات مختلفة أو تصفح الفئات.",
+        
+        // Filter
+        filter_all: "الكل",
+        filter_calculators: "الحاسبات",
+        filter_generators: "المولدات",
+        filter_idea_tools: "أدوات الأفكار",
+        filter_simulator: "محاكاة",
+        filter_tycoon: "إدارة",
+        filter_horror: "رعب",
+        filter_adventure: "مغامرة",
+        filter_rpg: "تقمص أدوار",
+        filter_fighting: "قتال",
+        filter_survival: "بقاء",
+        filter_anime: "أنمي",
+        filter_fantasy: "فانتازيا",
+        filter_military: "عسكري",
+        
+        // Tool Names
+        tool_robux_calc: "حاسبة الروبوكس",
+        tool_gamepass_calc: "حاسبة أرباح تذاكر اللعبة",
+        tool_clothing_calc: "حاسبة أرباح الملابس",
+        tool_ugc_calc: "حاسبة أرباح المحتوى",
+        tool_devex_calc: "حاسبة DevEx",
+        tool_tax_calc: "حاسبة ضريبة روبلوكس",
+        tool_server_calc: "حاسبة تكلفة السيرفر",
+        tool_username_gen: "مولد اسماء المستخدمين",
+        tool_group_gen: "مولد اسماء المجموعات",
+        tool_display_gen: "مولد اسماء العرض",
+        tool_game_name_gen: "مولد اسماء الألعاب",
+        tool_clan_gen: "مولد اسماء العشائر",
+        tool_bio_gen: "مولد السيرة الذاتية",
+        tool_desc_gen: "مولد وصف اللعبة",
+        tool_currency_gen: "مولد العملات",
+        tool_badge_gen: "مولد اسماء الشارات",
+        tool_idea_gen: "مولد أفكار الألعاب",
+        tool_update_gen: "مولد أفكار التحديثات",
+        tool_event_gen: "مولد الفعاليات",
+        tool_challenge_gen: "مولد التحديات",
+        
+        // Tool Descriptions
+        tool_desc_robux_calc: "حول الروبوكس إلى دولار أمريكي",
+        tool_desc_devex_calc: "احسب أرباحك من برنامج المطورين",
+        tool_desc_username_gen: "ولد اسماء مستخدمين فريدة ومبدعة",
+        tool_desc_idea_gen: "احصل على أفكار ألعاب عشوائية",
+        tool_desc_tax_calc: "احسب استقطاعات ضريبة السوق",
+        tool_desc_server_calc: "قدر تكاليف استضافة السيرفرات الخاصة",
+        tool_desc_gamepass_calc: "احسب الأرباح المتوقعة من تذاكر اللعبة",
+        tool_desc_clothing_calc: "قدر أرباح مبيعات الملابس",
+        tool_desc_ugc_calc: "احسب أرباح عناصر المحتوى",
+        tool_desc_group_gen: "أنشئ اسماء مجموعات مميزة",
+        tool_desc_display_gen: "ولد اسماء عرض أنيقة",
+        tool_desc_game_name_gen: "أنشئ عناوين ألعاب جذابة",
+        tool_desc_clan_gen: "ولد اسماء عشائر ملحمية",
+        tool_desc_bio_gen: "أنشئ سير ذاتية رائعة",
+        tool_desc_desc_gen: "ولد أوصاف ألعاب مشوقة",
+        tool_desc_currency_gen: "أنشئ اسماء عملات فريدة",
+        tool_desc_badge_gen: "ولد اسماء شارات إبداعية",
+        tool_desc_update_gen: "احصل على أفكار لتحديثات اللعبة",
+        tool_desc_event_gen: "ولد مفاهيم فعاليات داخل اللعبة",
+        tool_desc_challenge_gen: "أنشئ تحديات عشوائية",
+        
+        // Tool UI
+        label_enter_robux: "أدخل كمية الروبوكس:",
+        label_estimated_usd: "القيمة المقدرة بالدولار",
+        label_after_tax: "بعد خصم 30% ضريبة:",
+        label_select_style: "اختر النمط:",
+        label_select_category: "اختر الفئة:",
+        label_generated: "النتيجة المولدة",
+        label_generate_new: "توليد جديد",
+        label_copy: "نسخ",
+        label_save: "حفظ في المفضلة",
+        label_remove: "إزالة",
+        label_share: "مشاركة",
+        label_copy_result: "نسخ النتيجة",
+        label_open_tool: "فتح الأداة",
+        label_coming_soon: "قريباً",
+        label_under_development: "هذه الأداة قيد التطوير.",
+        
+        // Categories
+        cat_cool: "رائع",
+        cat_rare: "نادر",
+        cat_gaming: "ألعاب",
+        cat_funny: "مضحك",
+        cat_pro: "محترف",
+        cat_short: "قصير",
+        cat_aesthetic: "جمالي",
+        
+        // Ideas
+        ideas_page_title: "أكثر من 100 فكرة لعبة روبلوكس",
+        ideas_search: "ابحث عن أفكار الألعاب...",
+        idea_difficulty_easy: "سهل",
+        idea_difficulty_medium: "متوسط",
+        idea_difficulty_hard: "صعب",
+        
+        // Resources
+        resources_title: "موارد تطوير روبلوكس",
+        resource_getting_started: "البدء مع روبلوكس ستوديو",
+        resource_getting_started_desc: "دليل شامل للمبتدئين في واجهة وأدوات روبلوكس ستوديو. تعلم كيفية إنشاء لعبتك الأولى.",
+        resource_shortcuts: "اختصارات ستوديو الأساسية",
+        resource_shortcuts_desc: "أتقن اختصارات لوحة المفاتيح لتعزيز سرعة تطويرك وكفاءة سير العمل.",
+        resource_lua_basics: "أساسيات برمجة Lua",
+        resource_lua_basics_desc: "ابدأ تعلم لغة Lua، لغة البرمجة التي تشغل ألعاب روبلوكس.",
+        resource_building_tips: "نصائح وتقنيات البناء",
+        resource_building_tips_desc: "تقنيات بناء احترافية لإنشاء بيئات وهياكل مذهلة.",
+        resource_game_design: "مبادئ تصميم الألعاب",
+        resource_game_design_desc: "تعلم مفاهيم تصميم الألعاب الأساسية لإنشاء تجارب ممتعة.",
+        resource_monetization: "دليل تحقيق الربح",
+        resource_monetization_desc: "تعلم كيفية تحقيق الربح من لعبتك عبر تذاكر اللعبة ومنتجات المطورين.",
+        resource_performance: "تحسين الأداء",
+        resource_performance_desc: "نصائح للحفاظ على تشغيل لعبتك بسلاسة مع FPS عالي.",
+        resource_publishing: "دليل النشر",
+        resource_publishing_desc: "دليل خطوة بخطوة لنشر لعبتك على منصة روبلوكس.",
+        resource_common_mistakes: "أخطاء المبتدئين الشائعة",
+        resource_common_mistakes_desc: "أخطاء شائعة يقع فيها المطورون الجدد وكيفية تجنبها.",
+        
+        // Favorites
+        favorites_empty: "لا توجد مفضلات بعد. ابدأ بإضافة الأدوات والأفكار التي تعجبك!",
+        favorites_clear: "مسح كل المفضلة",
+        favorites_confirm_clear: "هل أنت متأكد من رغبتك في إزالة كل المفضلة؟",
+        
+        // History
+        history_title: "النشاط الأخير",
+        history_empty: "لا يوجد سجل بعد. ابدأ باستخدام الأدوات لرؤية نشاطك.",
+        history_clear: "مسح السجل",
+        
+        // Notifications
+        toast_copied: "📋 تم النسخ إلى الحافظة!",
+        toast_saved: "⭐ تمت الإضافة إلى المفضلة!",
+        toast_removed: "🗑️ تمت الإزالة من المفضلة",
+        toast_cleared: "🧹 تم مسح كل المفضلة",
+        toast_language_changed: "🌐 تم تغيير اللغة بنجاح",
+        toast_theme_changed: "🎨 تم تحديث المظهر",
+        toast_error: "❌ حدث خطأ ما. يرجى المحاولة مرة أخرى.",
+        toast_offline: "📡 أنت غير متصل. استخدام البيانات المخزنة.",
+        toast_online: "🌐 تم استعادة الاتصال!",
+        
+        // Footer
+        footer_desc: "أدوات مجانية متميزة لمطوري روبلوكس حول العالم. بدون إعلانات، بدون تتبع، مجاني للأبد.",
+        quick_links: "روابط سريعة",
+        legal: "قانوني",
+        connect: "تواصل معنا",
+        all_rights: "جميع الحقوق محفوظة.",
+        footer_disclaimer: "غير تابع لشركة روبلوكس. روبلوكس علامة تجارية مسجلة.",
+        
+        // Misc
+        loading: "جاري التحميل...",
+        loading_tools: "جاري تحميل الأدوات...",
+        loading_ideas: "جاري تحميل الأفكار...",
+        loading_resources: "جاري تحميل الموارد...",
+        back_to_top: "العودة للأعلى",
+        close: "إغلاق",
+        yes: "نعم",
+        no: "لا",
+        confirm: "تأكيد",
+        cancel: "إلغاء",
+    },
+    
+    fr: {
+        // Navigation
+        home: "Accueil",
+        tools: "Outils",
+        ideas: "Idées",
+        resources: "Ressources",
+        favorites: "Favoris",
+        privacy: "Confidentialité",
+        terms: "Conditions",
+        cookies: "Politique de cookies",
+        
+        // Hero Section
+        hero_badge: "🚀 Gratuit pour toujours • Sans pub • Open Source",
+        hero_title: "La Plateforme Roblox Ultime",
+        hero_desc: "Des calculateurs professionnels, des générateurs créatifs et des ressources expertes pour votre parcours de développement Roblox. Entièrement gratuit, sans inscription.",
+        hero_cta_tools: "⚡ Explorer les outils",
+        hero_cta_ideas: "💡 Trouver des idées",
+        hero_cta_resources: "📚 En savoir plus",
+        
+        // Stats
+        tools_count: "Outils professionnels",
+        ideas_count: "Idées de jeux",
+        users_count: "Créateurs satisfaits",
+        rating: "Note des utilisateurs",
+        
+        // Sections
+        popular_tools: "Outils populaires",
+        recent_tools: "Ajoutés récemment",
+        all_tools: "Tous les outils",
+        featured_categories: "Catégories en vedette",
+        faq_title: "Questions fréquentes",
+        cta_title: "Prêt à créer ?",
+        cta_desc: "Commencez à utiliser nos outils gratuits et donnez vie à vos idées Roblox.",
+        
+        // Search
+        search_placeholder: "Rechercher outils, idées, ressources...",
+        search_no_results: "Aucun résultat pour",
+        search_try_again: "Essayez différents mots-clés ou parcourez les catégories.",
+        
+        // Filter
+        filter_all: "Tout",
+        filter_calculators: "Calculateurs",
+        filter_generators: "Générateurs",
+        filter_idea_tools: "Outils d'idées",
+        filter_simulator: "Simulateur",
+        filter_tycoon: "Tycoon",
+        filter_horror: "Horreur",
+        filter_adventure: "Aventure",
+        filter_rpg: "RPG",
+        filter_fighting: "Combat",
+        filter_survival: "Survie",
+        filter_anime: "Animé",
+        filter_fantasy: "Fantaisie",
+        filter_military: "Militaire",
+        
+        // Tool Names
+        tool_robux_calc: "Calculateur Robux",
+        tool_gamepass_calc: "Calculateur de profit Game Pass",
+        tool_clothing_calc: "Calculateur de profit vêtements",
+        tool_ugc_calc: "Calculateur de profit UGC",
+        tool_devex_calc: "Calculateur DevEx",
+        tool_tax_calc: "Calculateur de taxe Roblox",
+        tool_server_calc: "Calculateur de coût serveur",
+        tool_username_gen: "Générateur de pseudo",
+        tool_group_gen: "Générateur de nom de groupe",
+        tool_display_gen: "Générateur de nom d'affichage",
+        tool_game_name_gen: "Générateur de nom de jeu",
+        tool_clan_gen: "Générateur de nom de clan",
+        tool_bio_gen: "Générateur de bio",
+        tool_desc_gen: "Générateur de description",
+        tool_currency_gen: "Générateur de monnaie",
+        tool_badge_gen: "Générateur de nom de badge",
+        tool_idea_gen: "Générateur d'idées de jeu",
+        tool_update_gen: "Générateur d'idées de mise à jour",
+        tool_event_gen: "Générateur d'événements",
+        tool_challenge_gen: "Générateur de défis",
+        
+        // Tool Descriptions
+        tool_desc_robux_calc: "Convertissez les Robux en USD",
+        tool_desc_devex_calc: "Calculez vos gains Developper Exchange",
+        tool_desc_username_gen: "Générez des pseudos uniques et créatifs",
+        tool_desc_idea_gen: "Inspirez-vous avec des concepts de jeu aléatoires",
+        tool_desc_tax_calc: "Calculez les déductions fiscales du marché",
+        tool_desc_server_calc: "Estimez les coûts d'hébergement de serveur",
+        tool_desc_gamepass_calc: "Calculez les revenus potentiels des Game Pass",
+        tool_desc_clothing_calc: "Estimez les profits des ventes de vêtements",
+        tool_desc_ugc_calc: "Calculez les gains des articles UGC",
+        tool_desc_group_gen: "Créez des noms de groupe mémorables",
+        tool_desc_display_gen: "Générez des noms d'affichage élégants",
+        tool_desc_game_name_gen: "Créez des titres de jeu accrocheurs",
+        tool_desc_clan_gen: "Générez des noms de clan épiques",
+        tool_desc_bio_gen: "Créez des bios de profil cool",
+        tool_desc_desc_gen: "Générez des descriptions de jeu engageantes",
+        tool_desc_currency_gen: "Créez des noms de monnaie uniques",
+        tool_desc_badge_gen: "Générez des noms de badge créatifs",
+        tool_desc_update_gen: "Obtenez des idées de mise à jour",
+        tool_desc_event_gen: "Générez des concepts d'événements",
+        tool_desc_challenge_gen: "Créez des défis aléatoires",
+        
+        // Tool UI
+        label_enter_robux: "Entrez le montant en Robux :",
+        label_estimated_usd: "Valeur USD estimée",
+        label_after_tax: "Après 30% de taxe :",
+        label_select_style: "Sélectionnez le style :",
+        label_select_category: "Sélectionnez la catégorie :",
+        label_generated: "Résultat généré",
+        label_generate_new: "Générer nouveau",
+        label_copy: "Copier",
+        label_save: "Enregistrer",
+        label_remove: "Supprimer",
+        label_share: "Partager",
+        label_copy_result: "Copier le résultat",
+        label_open_tool: "Ouvrir l'outil",
+        label_coming_soon: "Bientôt disponible",
+        label_under_development: "Cet outil est en cours de développement.",
+        
+        // Categories
+        cat_cool: "Cool",
+        cat_rare: "Rare",
+        cat_gaming: "Gaming",
+        cat_funny: "Drôle",
+        cat_pro: "Pro",
+        cat_short: "Court",
+        cat_aesthetic: "Esthétique",
+        
+        // Ideas
+        ideas_page_title: "Plus de 100 idées de jeux Roblox",
+        ideas_search: "Rechercher des idées de jeux...",
+        idea_difficulty_easy: "Facile",
+        idea_difficulty_medium: "Moyen",
+        idea_difficulty_hard: "Difficile",
+        
+        // Resources
+        resources_title: "Ressources de développement Roblox",
+        resource_getting_started: "Débuter avec Roblox Studio",
+        resource_getting_started_desc: "Guide complet pour débutants sur l'interface, les outils et les opérations de base de Roblox Studio.",
+        resource_shortcuts: "Raccourcis Studio essentiels",
+        resource_shortcuts_desc: "Maîtrisez ces raccourcis clavier pour accélérer votre développement.",
+        resource_lua_basics: "Bases du scripting Lua",
+        resource_lua_basics_desc: "Commencez à apprendre Lua, le langage de programmation des jeux Roblox.",
+        resource_building_tips: "Conseils de construction",
+        resource_building_tips_desc: "Techniques de construction professionnelles pour des environnements époustouflants.",
+        resource_game_design: "Principes de conception de jeu",
+        resource_game_design_desc: "Apprenez les concepts de base pour créer des expériences engageantes.",
+        resource_monetization: "Guide de monétisation",
+        resource_monetization_desc: "Apprenez à monétiser votre jeu avec des Game Pass et produits développeur.",
+        resource_performance: "Optimisation des performances",
+        resource_performance_desc: "Conseils pour maintenir votre jeu fluide avec un FPS élevé.",
+        resource_publishing: "Guide de publication",
+        resource_publishing_desc: "Guide étape par étape pour publier votre jeu sur Roblox.",
+        resource_common_mistakes: "Erreurs de débutant à éviter",
+        resource_common_mistakes_desc: "Pièges courants des nouveaux développeurs et comment les éviter.",
+        
+        // Favorites
+        favorites_empty: "Aucun favori pour le moment. Ajoutez des outils et idées que vous aimez !",
+        favorites_clear: "Effacer tous les favoris",
+        favorites_confirm_clear: "Voulez-vous vraiment supprimer tous les favoris ?",
+        
+        // History
+        history_title: "Activité récente",
+        history_empty: "Aucun historique. Commencez à utiliser les outils.",
+        history_clear: "Effacer l'historique",
+        
+        // Notifications
+        toast_copied: "📋 Copié dans le presse-papiers !",
+        toast_saved: "⭐ Ajouté aux favoris !",
+        toast_removed: "🗑️ Retiré des favoris",
+        toast_cleared: "🧹 Tous les favoris effacés",
+        toast_language_changed: "🌐 Langue changée avec succès",
+        toast_theme_changed: "🎨 Thème mis à jour",
+        toast_error: "❌ Une erreur est survenue. Veuillez réessayer.",
+        toast_offline: "📡 Vous êtes hors ligne. Données en cache utilisées.",
+        toast_online: "🌐 De retour en ligne !",
+        
+        // Footer
+        footer_desc: "Outils gratuits premium pour les créateurs Roblox du monde entier. Sans pub, sans tracking, gratuit pour toujours.",
+        quick_links: "Liens rapides",
+        legal: "Mentions légales",
+        connect: "Connectez-vous",
+        all_rights: "Tous droits réservés.",
+        footer_disclaimer: "Non affilié à Roblox Corporation. Roblox est une marque déposée.",
+        
+        // Misc
+        loading: "Chargement...",
+        loading_tools: "Chargement des outils...",
+        loading_ideas: "Chargement des idées...",
+        loading_resources: "Chargement des ressources...",
+        back_to_top: "Retour en haut",
+        close: "Fermer",
+        yes: "Oui",
+        no: "Non",
+        confirm: "Confirmer",
+        cancel: "Annuler",
+    }
+};
+
+// Export for module use
+if (typeof module !== 'undefined' && module.exports) {
+    module.exports = translations;
+}
